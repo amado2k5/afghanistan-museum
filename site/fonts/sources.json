@@ -1,0 +1,51 @@
+{
+  "faces": [
+    {
+      "family": "Bitter",
+      "file": "bitter/bitter-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "bitter/LICENSE",
+      "subsets": [],
+      "sha256": "03214c8e6e18b5b157fd9c466ccc0a46c6eac1ae11a15c197a8d417ef767ed4d"
+    },
+    {
+      "family": "Onest",
+      "file": "onest/onest-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "onest/LICENSE",
+      "subsets": [],
+      "sha256": "9a315a497970ec84f6319e610dee1d2a98cdae223ba6910dd2d53eea9c5ff446"
+    },
+    {
+      "family": "Onest",
+      "file": "onest/onest-math-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "onest/LICENSE",
+      "subsets": [],
+      "sha256": "3b82049f056773474db58a022f549edce44fddd40aa7278250386184050d31d4"
+    },
+    {
+      "family": "Onest",
+      "file": "onest/onest-symbols-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "onest/LICENSE",
+      "subsets": [],
+      "sha256": "fd868d1468b79a0944661355adc7fcf3841fdf6e6e938283a41ae391e8f0457c"
+    },
+    {
+      "family": "Gulzar",
+      "file": "gulzar/gulzar-arabic-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "gulzar/LICENSE",
+      "subsets": [
+        "arab"
+      ],
+      "sha256": "1130a7aecfdae02a856c3ad610f67f2ce8de1d5ae2997d6089a13d53bda53324"
+    }
+  ]
+}
