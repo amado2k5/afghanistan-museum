@@ -1,0 +1,21 @@
+* { box-sizing: border-box }
+:root { color-scheme: light dark; --paper: #f2d3ca; --ink: #222c2a; --clay: #63201c; --line: #966857 }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #352420; --ink: #f7f0df; --clay: #ffb978; --line: #ae8a65 }
+}
+body { margin: auto; max-width: 54rem; padding: clamp(1rem, 5vw, 4rem); font: 1.125rem/1.65 Georgia, serif; color: var(--ink); background: var(--paper); overflow-wrap: anywhere }
+header, footer, nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; font: 1rem/1.5 system-ui, sans-serif; align-items: center }
+header, footer { border-block: 1px solid var(--line); padding-block: .75rem }
+h1, h2 { line-height: 1.12; font-weight: normal; text-wrap: balance }
+h1 { font-size: clamp(3rem, 9vw, 6.8rem); margin: .65em 0 .24em }
+h2 { font-size: clamp(1.85rem, 4vw, 3rem); margin: .2em 0 }
+.lead { max-width: 45ch; font-size: 1.35rem }
+a, summary { color: var(--clay); text-underline-offset: .25em }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--clay); outline-offset: 4px }
+nav a, header a, footer a, summary { display: inline-block; min-height: 44px; padding-block: .55rem }
+article { margin-block: 3rem; padding-inline-start: clamp(1rem, 4vw, 2.5rem); border-inline-start: .3rem solid var(--clay); scroll-margin: 1rem }
+article p { max-width: 60ch }
+.place { font: 600 .95rem/1.5 system-ui, sans-serif; color: var(--clay) }
+summary { cursor: pointer; font-family: system-ui, sans-serif; text-decoration: underline }
+summary::before { content: "+ "; font-weight: bold }
+details[open] summary::before { content: "− " }

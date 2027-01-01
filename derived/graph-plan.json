@@ -1,0 +1,52 @@
+{
+ "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
+ "museum": "afghanistan",
+ "rev": "7f1d2d7fcf241555",
+ "limits": {
+  "nodes": 200000,
+  "relationships": 400000,
+  "share": 0.85
+ },
+ "budget": {
+  "nodes": 170000,
+  "relationships": 340000
+ },
+ "records": 60,
+ "nodes": 47,
+ "relationships": 8,
+ "used_percent": {
+  "nodes": 0.02,
+  "relationships": 0
+ },
+ "labels": {
+  "Event": 3,
+  "Holder": 1,
+  "Monument": 4,
+  "Person": 1,
+  "Place": 37,
+  "State": 1
+ },
+ "types": {
+  "LOCATED_IN": 4,
+  "OCCURRED_AT": 2,
+  "RELATED_TO": 2
+ },
+ "steps": [
+  {
+   "name": "Study records",
+   "records": 47,
+   "loaded": 47,
+   "left_out": 0
+  }
+ ],
+ "left_out": {
+  "never": {
+   "source": 12
+  },
+  "no_step": 1,
+  "cut": 0,
+  "cut_by": null,
+  "relationships": 0
+ },
+ "properties": {}
+}

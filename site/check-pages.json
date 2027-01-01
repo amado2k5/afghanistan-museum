@@ -1,0 +1,24 @@
+{
+  "families": {
+    "home": "/",
+    "record": "/monument/jam-minaret/",
+    "map": "/map/",
+    "age": "/chronology/documenting-sites/",
+    "age-index": "/chronology/",
+    "about": "/about/",
+    "method": "/about/method/",
+    "pair": "/linked-traces/",
+    "search": "/search/",
+    "by-name": "/trace-index/monument/"
+  },
+  "scripted": [
+    {
+      "fills": "search",
+      "page": "/search/#q=Jam",
+      "empty": "/search/#q=zzzznomatch",
+      "service": "search",
+      "ready": "#find-status[data-ready=\"true\"]",
+      "region": "#find-status"
+    }
+  ]
+}

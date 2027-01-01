@@ -1,0 +1,220 @@
+{
+  "about": "The 34 provinces in Open Admin Data and the 2023 PCGN factfile. The points are approximate labels, without inferred boundaries.",
+  "unit_key": "unit",
+  "levels": [
+    {
+      "kind": "country",
+      "rank": 5
+    },
+    {
+      "kind": "province",
+      "rank": 4
+    }
+  ],
+  "units": [
+    {
+      "unit": "AF01",
+      "kind": "province",
+      "name": "Kabul Province",
+      "record": "place/province-kabul"
+    },
+    {
+      "unit": "AF02",
+      "kind": "province",
+      "name": "Kapisa Province",
+      "record": "place/province-kapisa"
+    },
+    {
+      "unit": "AF03",
+      "kind": "province",
+      "name": "Parwan Province",
+      "record": "place/province-parwan"
+    },
+    {
+      "unit": "AF04",
+      "kind": "province",
+      "name": "Maidan Wardak Province",
+      "record": "place/province-maidan-wardak"
+    },
+    {
+      "unit": "AF05",
+      "kind": "province",
+      "name": "Logar Province",
+      "record": "place/province-logar"
+    },
+    {
+      "unit": "AF06",
+      "kind": "province",
+      "name": "Nangarhar Province",
+      "record": "place/province-nangarhar"
+    },
+    {
+      "unit": "AF07",
+      "kind": "province",
+      "name": "Laghman Province",
+      "record": "place/province-laghman"
+    },
+    {
+      "unit": "AF08",
+      "kind": "province",
+      "name": "Panjsher Province",
+      "record": "place/province-panjsher"
+    },
+    {
+      "unit": "AF09",
+      "kind": "province",
+      "name": "Baghlan Province",
+      "record": "place/province-baghlan"
+    },
+    {
+      "unit": "AF10",
+      "kind": "province",
+      "name": "Bamyan Province",
+      "record": "place/province-bamyan"
+    },
+    {
+      "unit": "AF11",
+      "kind": "province",
+      "name": "Ghazni Province",
+      "record": "place/province-ghazni"
+    },
+    {
+      "unit": "AF12",
+      "kind": "province",
+      "name": "Paktika Province",
+      "record": "place/province-paktika"
+    },
+    {
+      "unit": "AF13",
+      "kind": "province",
+      "name": "Paktya Province",
+      "record": "place/province-paktya"
+    },
+    {
+      "unit": "AF14",
+      "kind": "province",
+      "name": "Khost Province",
+      "record": "place/province-khost"
+    },
+    {
+      "unit": "AF15",
+      "kind": "province",
+      "name": "Kunar Province",
+      "record": "place/province-kunar"
+    },
+    {
+      "unit": "AF16",
+      "kind": "province",
+      "name": "Nuristan Province",
+      "record": "place/province-nuristan"
+    },
+    {
+      "unit": "AF17",
+      "kind": "province",
+      "name": "Badakhshan Province",
+      "record": "place/province-badakhshan"
+    },
+    {
+      "unit": "AF18",
+      "kind": "province",
+      "name": "Takhar Province",
+      "record": "place/province-takhar"
+    },
+    {
+      "unit": "AF19",
+      "kind": "province",
+      "name": "Kunduz Province",
+      "record": "place/province-kunduz"
+    },
+    {
+      "unit": "AF20",
+      "kind": "province",
+      "name": "Samangan Province",
+      "record": "place/province-samangan"
+    },
+    {
+      "unit": "AF21",
+      "kind": "province",
+      "name": "Balkh Province",
+      "record": "place/province-balkh"
+    },
+    {
+      "unit": "AF22",
+      "kind": "province",
+      "name": "Sar-e-Pul Province",
+      "record": "place/province-sar-e-pul"
+    },
+    {
+      "unit": "AF23",
+      "kind": "province",
+      "name": "Ghor Province",
+      "record": "place/province-ghor"
+    },
+    {
+      "unit": "AF24",
+      "kind": "province",
+      "name": "Daykundi Province",
+      "record": "place/province-daykundi"
+    },
+    {
+      "unit": "AF25",
+      "kind": "province",
+      "name": "Uruzgan Province",
+      "record": "place/province-uruzgan"
+    },
+    {
+      "unit": "AF26",
+      "kind": "province",
+      "name": "Zabul Province",
+      "record": "place/province-zabul"
+    },
+    {
+      "unit": "AF27",
+      "kind": "province",
+      "name": "Kandahar Province",
+      "record": "place/province-kandahar"
+    },
+    {
+      "unit": "AF28",
+      "kind": "province",
+      "name": "Jawzjan Province",
+      "record": "place/province-jawzjan"
+    },
+    {
+      "unit": "AF29",
+      "kind": "province",
+      "name": "Faryab Province",
+      "record": "place/province-faryab"
+    },
+    {
+      "unit": "AF30",
+      "kind": "province",
+      "name": "Hilmand Province",
+      "record": "place/province-hilmand"
+    },
+    {
+      "unit": "AF31",
+      "kind": "province",
+      "name": "Badghis Province",
+      "record": "place/province-badghis"
+    },
+    {
+      "unit": "AF32",
+      "kind": "province",
+      "name": "Hirat Province",
+      "record": "place/province-hirat"
+    },
+    {
+      "unit": "AF33",
+      "kind": "province",
+      "name": "Farah Province",
+      "record": "place/province-farah"
+    },
+    {
+      "unit": "AF34",
+      "kind": "province",
+      "name": "Nimroz Province",
+      "record": "place/province-nimroz"
+    }
+  ]
+}

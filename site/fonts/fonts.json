@@ -1,0 +1,78 @@
+[
+ {
+  "family": "Bitter",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/bitter-regular-latin-be395c2d7d.woff2",
+  "bytes": 10076,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+2013, U+2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "5336a0105f462ac9",
+  "licence": "text/bitter/LICENSE",
+  "copyright": "Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro) with Reserved Font Name \"Bitter Pro\"."
+ },
+ {
+  "family": "Onest",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/onest-regular-latin-4c17ceb38f.woff2",
+  "bytes": 8736,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+2013, U+2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "15377ca686b98141",
+  "licence": "text/onest/LICENSE",
+  "copyright": "Copyright 2021 The Onest Project Authors (https://github.com/googlefonts/onest)"
+ },
+ {
+  "family": "Onest",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/onest-regular-latin-872dc39fed.woff2",
+  "bytes": 8224,
+  "range": "U+0020-007E",
+  "scripts": [
+   "latn"
+  ],
+  "source": "1b3d62d545a58442",
+  "licence": "text/onest/LICENSE",
+  "copyright": "Copyright 2021 The Onest Project Authors (https://github.com/googlefonts/onest)"
+ },
+ {
+  "family": "Onest",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/onest-regular-latin-f77146e449.woff2",
+  "bytes": 6536,
+  "range": "U+0020, U+0023, U+002A, U+0030-0039, U+0041-005A, U+0061-007A",
+  "scripts": [
+   "latn"
+  ],
+  "source": "57b84602f22c1577",
+  "licence": "text/onest/LICENSE",
+  "copyright": "Copyright 2021 The Onest Project Authors (https://github.com/googlefonts/onest)"
+ },
+ {
+  "family": "Gulzar",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/gulzar-regular-arab-86db5fe137.woff2",
+  "bytes": 93592,
+  "range": "U+0020, U+0627-0628, U+062A, U+062C, U+062E-062F, U+0631-0634, U+063A, U+0641, U+0644-0648, U+067E, U+06A9, U+06AF, U+06CC, U+200C",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "651d3e8306281dab",
+  "licence": "text/gulzar/LICENSE",
+  "copyright": "Copyright 2021 The Gulzar Project Authors (https://github.com/simoncozens/Gulzar)"
+ }
+]

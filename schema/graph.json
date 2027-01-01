@@ -1,0 +1,22 @@
+{
+  "about": "Records of the local study.",
+  "steps": [
+    {
+      "name": "Study records",
+      "where": {
+        "cls": [
+          "state",
+          "person",
+          "event",
+          "monument",
+          "place",
+          "holder"
+        ]
+      }
+    }
+  ],
+  "never": [
+    "media",
+    "source"
+  ]
+}

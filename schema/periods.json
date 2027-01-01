@@ -1,0 +1,23 @@
+{
+  "about": "Provisional study period for the modern documentation projects.",
+  "first_sure_year": 1,
+  "first_dated_year": 1,
+  "words": [],
+  "chapters": [
+    {
+      "n": 1,
+      "id": "period/documenting-sites",
+      "label": "Documenting sites and collections",
+      "long": "Archaeological work at Jam and library projects in Kabul.",
+      "start": 2003,
+      "end": null,
+      "src": {
+        "start": {
+          "label": "Minaret of Jam Archaeological Project",
+          "authority": "https://www.antiquity.ac.uk/projgall/thomas303",
+          "note": "Fieldwork in 2003 and conclusions, figures 5–6"
+        }
+      }
+    }
+  ]
+}

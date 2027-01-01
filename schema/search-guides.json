@@ -1,0 +1,38 @@
+{
+  "about": "Follow the material evidence.",
+  "guides": [
+    {
+      "words": [
+        "Jam",
+        "Brick"
+      ],
+      "title": "Brickwork at Jam",
+      "to": [
+        "story/five-traces",
+        "monument/jam-paving",
+        "monument/jam-minaret"
+      ]
+    }
+  ],
+  "first": [
+    {
+      "words": [
+        "Jam"
+      ],
+      "to": [
+        "story/five-traces"
+      ]
+    }
+  ],
+  "typed": [
+    [
+      "Jam",
+      "/story/five-traces/"
+    ]
+  ],
+  "start": {
+    "people": {
+      "person/ghiyas-al-din": 1194
+    }
+  }
+}

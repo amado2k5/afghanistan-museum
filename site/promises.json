@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "families": {
+    "about": "/about/",
+    "event": "/event/",
+    "holder": "/holder/",
+    "monument": "/monument/",
+    "person": "/person/",
+    "place": "/place/",
+    "source": "/source/",
+    "state": "/state/",
+    "story": "/story/",
+    "chronology": "/chronology/",
+    "trace-index": "/trace-index/"
+  },
+  "search": [
+    "/search/index.json",
+    "/search/guides.json"
+  ],
+  "atlas": false,
+  "media": false,
+  "texts": {
+    "index": "/search/text/index.json",
+    "word": "paving"
+  },
+  "graph": {
+    "record": "monument/jam-minaret"
+  }
+}

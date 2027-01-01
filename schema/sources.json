@@ -1,0 +1,115 @@
+{
+  "about": "Factual citations for the study.",
+  "sources": [
+    {
+      "id": "source/af-jam",
+      "url": "https://www.antiquity.ac.uk/projgall/thomas303",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "Minaret of Jam Archaeological Project",
+      "desc": "Fieldwork in 2003 and conclusions, figures 5–6",
+      "publisher": "Minaret of Jam Archaeological Project"
+    },
+    {
+      "id": "source/af-ghurids",
+      "url": "https://www.antiquity.ac.uk/projgall/thomas303",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "Minaret of Jam Archaeological Project",
+      "desc": "Historical background on the Ghurids and the region of Ghur",
+      "publisher": "Minaret of Jam Archaeological Project"
+    },
+    {
+      "id": "source/af-location",
+      "url": "https://whc.unesco.org/uploads/nominations/211rev.pdf#page=3",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "UNESCO · Minaret and Archaeological Remains of Jam",
+      "desc": "Nomination, section 1d, location and coordinates",
+      "publisher": "UNESCO"
+    },
+    {
+      "id": "source/af-garden",
+      "url": "https://www.archnet.org/sites/18333",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "Archnet · Chihilsitoon Garden and Palace Rehabilitation",
+      "desc": "Historical description of the veranda and the later pavilion",
+      "publisher": "Archnet"
+    },
+    {
+      "id": "source/af-library",
+      "url": "https://afghanistandl.nyu.edu/afghanistan/about.html",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "New York University Libraries · Afghanistan Digital Library",
+      "desc": "Project history, phases 1 and 2",
+      "publisher": "New York University Libraries"
+    },
+    {
+      "id": "source/af-kabul",
+      "url": "https://www.geonames.org/1138958/kabul.html",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "GeoNames · Kabul",
+      "desc": "Kabul, 1138958, coordinates and names",
+      "publisher": "GeoNames"
+    },
+    {
+      "id": "source/af-minaret",
+      "url": "https://whc.unesco.org/document/123017#page=36",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "UNESCO · Minaret and Archaeological Remains of Jam",
+      "desc": "Statement of outstanding universal value, historical description of the minaret",
+      "publisher": "UNESCO"
+    },
+    {
+      "id": "source/af-topdara",
+      "url": "https://www.afghanistan-analysts.org/en/reports/context-culture/the-largest-standing-stupa-in-afghanistan-a-short-history-of-the-buddhist-site-at-topdara/",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "Jelena Bjelica · The Buddhist site at Topdara",
+      "desc": "Afghanistan Analysts Network, 8 January 2020 · The drum and base",
+      "publisher": "Afghanistan Analysts Network"
+    },
+    {
+      "id": "source/af-bamiyan",
+      "url": "https://whc.unesco.org/en/list/208/",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "UNESCO · Cultural Landscape and Archaeological Remains of the Bamiyan Valley",
+      "desc": "Short description, first paragraph",
+      "publisher": "UNESCO"
+    },
+    {
+      "id": "source/af-open-admin",
+      "kind": "reference",
+      "label": "Open Admin Data · Afghanistan provinces",
+      "url": "https://openadmindata.org/af/provinces/",
+      "publisher": "Open Admin Data",
+      "lic": "cc-by",
+      "desc": "Province table: names, codes and published points",
+      "terms": "Open Admin Data · CC BY 4.0. The museum adds English labels."
+    },
+    {
+      "id": "source/af-pcgn",
+      "kind": "reference",
+      "label": "PCGN · Afghanistan Toponymic Factfile (2023)",
+      "url": "https://assets.publishing.service.gov.uk/media/6502d39c702634001389b835/Afghanistan_Toponymic_factfile.pdf",
+      "publisher": "PCGN",
+      "lic": "read-only",
+      "desc": "Administrative structure, pp. 4–5",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/af-unfpa-balkh",
+      "kind": "reference",
+      "label": "UNFPA Afghanistan · Balkh Socio-Demographic and Economic Survey",
+      "url": "https://afghanistan.unfpa.org/en/publications/balkh-socio-demographic-and-economic-survey",
+      "publisher": "UNFPA",
+      "lic": "read-only",
+      "desc": "Provincial survey coverage"
+    }
+  ]
+}
